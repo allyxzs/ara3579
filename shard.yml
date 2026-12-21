@@ -1,0 +1,10 @@
+name: ara3579
+version: 0.1.0
+authors:
+  - allyxzs
+description: "RAW & Editing Workflow Practice Coach — plans a gentle practice routine for RAW files: sessions, frames, review time and a 4-week goal (ARA 3579, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3579:
+    main: src/main.cr
